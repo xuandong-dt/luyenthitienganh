@@ -1,0 +1,17 @@
+{
+  "name": "luyen-thi-tieng-anh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trang web giao bài, trộn đề, chấm tự động (cả bài viết bằng AI) môn Tiếng Anh khối 10–12",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node dev.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}
