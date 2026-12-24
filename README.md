@@ -60,6 +60,12 @@ ra đề, nhập học sinh, mật khẩu giáo viên, khóa AI, chuyển dữ l
 | Chuyển dữ liệu từ bản cũ, sao lưu, khôi phục | tab **Dữ liệu** |
 | Tên trường, khóa Gemini, đổi mật khẩu giáo viên, nút đăng nhập Google | tab **Cài đặt** |
 
+**Chống gian lận** (chỉnh trong từng đề): chặn bôi đen/sao chép/in đề, chặn dán chữ vào bài, hiện tên học sinh mờ trên nền,
+ghi lại số lần rời trang và tự nộp khi rời quá số lần cho phép. Hết giờ thì máy chủ không nhận câu trả lời gửi lên nữa.
+
+**Phần nghe**: trong khung soạn đề bấm **🎧 Chèn file nghe** để tải file mp3 (dưới 30 MB) và giới hạn số lần nghe.
+**Bài luận**: bấm **✍ Chèn bài luận** để có sẵn đề, gợi ý cho học sinh và hướng dẫn chấm cho AI.
+
 Nên bấm **Tải bản sao lưu** (tab Dữ liệu) cuối mỗi tháng và cất file đó vào máy hoặc OneDrive.
 
 ---

@@ -2,7 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "public",
   "functions": {
-    "api/rpc.js": { "maxDuration": 60 }
+    "api/rpc.js": { "maxDuration": 60 },
+    "api/audio.js": { "maxDuration": 30 }
   },
   "headers": [
     { "source": "/(.*)", "headers": [

@@ -4,6 +4,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import handler from './api/rpc.js';
+import audio from './api/audio.js';
 
 if (fs.existsSync('.env')) for (const l of fs.readFileSync('.env', 'utf8').split(/\r?\n/)) {
   const m = l.match(/^\s*([A-Z_]+)\s*=\s*(.*)\s*$/); if (m && !process.env[m[1]]) process.env[m[1]] = m[2];
@@ -12,6 +13,10 @@ if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL && !process.env.PGLIT
 const LOAI = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.ico': 'image/x-icon' };
 
 http.createServer(async (req, res) => {
+  if (req.url.startsWith('/api/audio')) {
+    req.query = Object.fromEntries(new URL(req.url, 'http://x').searchParams);
+    return audio(req, res);
+  }
   if (req.url.startsWith('/api/rpc')) {
     let s = ''; for await (const c of req) s += c;
     req.body = s;
