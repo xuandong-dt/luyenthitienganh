@@ -64,6 +64,10 @@ ra đề, nhập học sinh, mật khẩu giáo viên, khóa AI, chuyển dữ l
 ghi lại số lần rời trang và tự nộp khi rời quá số lần cho phép. Hết giờ thì máy chủ không nhận câu trả lời gửi lên nữa.
 
 **Phần nghe**: trong khung soạn đề bấm **🎧 Chèn file nghe** để tải file mp3 (dưới 30 MB) và giới hạn số lần nghe.
+**Bài nói**: bấm **🎤 Chèn bài nói**. Học sinh chọn video đã quay (MP4) hoặc ghi âm trên trang; trang tách tiếng nói trên máy học sinh
+rồi mới gửi lên (khoảng 0,25 MB/phút). AI nghe, chép lời, chấm theo rubric, chỉ lỗi phát âm. Điểm là "điểm tạm" tới khi giáo viên duyệt.
+Xem dung lượng và xóa bản ghi cũ ở tab **Dữ liệu**.
+
 **Bài luận**: bấm **✍ Chèn bài luận** để có sẵn đề, gợi ý cho học sinh và hướng dẫn chấm cho AI.
 
 Nên bấm **Tải bản sao lưu** (tab Dữ liệu) cuối mỗi tháng và cất file đó vào máy hoặc OneDrive.
